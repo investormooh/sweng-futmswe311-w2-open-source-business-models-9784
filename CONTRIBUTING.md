@@ -64,4 +64,4 @@ They may request changes, clarification or improvements before approval. Contrib
 - Respect the project's Code of Conduct.
 - Keep contributions focused and well documented.
 
-Thank you for helping improve FUTMINNA Campus Transit OSS.
+Thank you for helping improve FUTMINNA Campus Transit OSS.move
